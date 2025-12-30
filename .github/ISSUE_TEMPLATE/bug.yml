@@ -1,13 +1,13 @@
-name: Bug report
-description: Report a bug in Vara OS (Beta)
+name: 🐞 Bug report
+description: Report a bug or unexpected behavior in Vara OS (Beta)
 labels: [bug]
 body:
   - type: textarea
-    id: description
+    id: summary
     attributes:
       label: What happened?
-      description: What did you expect to happen vs what actually happened?
-      placeholder: Clear steps help us fix issues faster.
+      description: Describe the bug clearly and concisely.
+      placeholder: Something didn’t work as expected when I…
     validations:
       required: true
 
@@ -15,18 +15,34 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      placeholder: 1. Go to… 2. Click… 3. See error
+      description: Help us reproduce the issue.
+      placeholder: |
+        1. Go to…
+        2. Click on…
+        3. See error
     validations:
       required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What did you expect to happen?
 
   - type: input
     id: route
     attributes:
-      label: Page / route
+      label: Page or route
       placeholder: /automations/new
 
   - type: input
     id: browser
     attributes:
       label: Browser & OS
-      placeholder: Chrome 123 / macOS
+      placeholder: Chrome 123 / Windows 11
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      placeholder: Screenshots, logs, or anything else helpful

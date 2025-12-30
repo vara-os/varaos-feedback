@@ -1,0 +1,12 @@
+name: 💬 General feedback
+description: Share thoughts, UX feedback, or suggestions
+labels: [feedback]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: Share your thoughts, ideas, or concerns.
+      placeholder: I noticed that…
+    validations:
+      required: true
